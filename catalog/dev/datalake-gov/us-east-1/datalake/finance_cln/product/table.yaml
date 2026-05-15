@@ -1,0 +1,4 @@
+grants:
+  - principal_arn: arn:aws:iam::123456789012:role/DataAnalystRole
+    select: true
+    describe: true
